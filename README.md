@@ -226,10 +226,8 @@ Contributions are welcome! Please:
 This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: [@Hilo22](https://github.com/Hilo22)
+- LinkedIn: [Minh Hieu](https://www.linkedin.com/in/hieuminh22/)
 
 ## 🙏 Acknowledgments
 
